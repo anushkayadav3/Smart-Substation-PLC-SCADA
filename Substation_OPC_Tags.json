@@ -1,0 +1,382 @@
+{
+  "name": "",
+  "tagType": "Provider",
+  "tags": [
+    {
+      "dataType": "Boolean",
+      "name": "F3_Reset",
+      "opcItemPath": "[Substation_PLC]1.C23",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "Hz",
+      "name": "Supply_Frequency",
+      "opcItemPath": "[Substation_PLC]1.HRF5",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Breaker",
+      "opcItemPath": "[Substation_PLC]1.C15",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "°C",
+      "name": "Transformer_Temp",
+      "opcItemPath": "[Substation_PLC]1.HRF7",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "V",
+      "name": "Bus_Voltage",
+      "opcItemPath": "[Substation_PLC]1.HRF3",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "kW",
+      "name": "Active_Power",
+      "opcItemPath": "[Substation_PLC]1.HRF19",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F3_Close",
+      "opcItemPath": "[Substation_PLC]1.C19",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F3_Fault",
+      "opcItemPath": "[Substation_PLC]1.C22",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Main_Breaker",
+      "opcItemPath": "[Substation_PLC]1.C3",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "A",
+      "name": "Total_Current",
+      "opcItemPath": "[Substation_PLC]1.HRF15",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Undervoltage",
+      "opcItemPath": "[Substation_PLC]1.C26",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Fault_Reset",
+      "opcItemPath": "[Substation_PLC]1.C5",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Open",
+      "opcItemPath": "[Substation_PLC]1.C8",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Breaker",
+      "opcItemPath": "[Substation_PLC]1.C9",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Fault",
+      "opcItemPath": "[Substation_PLC]1.C10",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Fault",
+      "opcItemPath": "[Substation_PLC]1.C16",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "name": "_types_",
+      "tagType": "Folder"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "kVA",
+      "name": "Apparent_Power",
+      "opcItemPath": "[Substation_PLC]1.HRF21",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Main_Open",
+      "opcItemPath": "[Substation_PLC]1.C2",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Close",
+      "opcItemPath": "[Substation_PLC]1.C13",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Trip",
+      "opcItemPath": "[Substation_PLC]1.C18",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F3_Trip",
+      "opcItemPath": "[Substation_PLC]1.C24",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Main_Fault",
+      "opcItemPath": "[Substation_PLC]1.C4",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F3_Open",
+      "opcItemPath": "[Substation_PLC]1.C20",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Reset",
+      "opcItemPath": "[Substation_PLC]1.C11",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Open",
+      "opcItemPath": "[Substation_PLC]1.C14",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F2_Reset",
+      "opcItemPath": "[Substation_PLC]1.C17",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Close",
+      "opcItemPath": "[Substation_PLC]1.C7",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Main_Close",
+      "opcItemPath": "[Substation_PLC]1.C1",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": false,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "name": "Power_Factor",
+      "opcItemPath": "[Substation_PLC]1.HRF17",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engHigh": 500.0,
+      "engUnit": "V",
+      "name": "Supply_Voltage",
+      "opcItemPath": "[Substation_PLC]1.HRF1",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "kVAr",
+      "name": "Reactive_Power",
+      "opcItemPath": "[Substation_PLC]1.HRF23",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Overvoltage",
+      "opcItemPath": "[Substation_PLC]1.C25",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Transformer_Overload",
+      "opcItemPath": "[Substation_PLC]1.C28",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Overtemperature",
+      "opcItemPath": "[Substation_PLC]1.C27",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "A",
+      "name": "F2_Current",
+      "opcItemPath": "[Substation_PLC]1.HRF11",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "A",
+      "name": "F3_Current",
+      "opcItemPath": "[Substation_PLC]1.HRF13",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F3_Breaker",
+      "opcItemPath": "[Substation_PLC]1.C21",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Float4",
+      "engUnit": "A",
+      "name": "F1_Current",
+      "opcItemPath": "[Substation_PLC]1.HRF9",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "Trip_Latch",
+      "opcItemPath": "[Substation_PLC]1.C6",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    },
+    {
+      "dataType": "Boolean",
+      "name": "F1_Trip",
+      "opcItemPath": "[Substation_PLC]1.C12",
+      "opcServer": "Ignition OPC UA Server",
+      "readOnly": true,
+      "tagType": "AtomicTag",
+      "valueSource": "opc"
+    }
+  ]
+}
